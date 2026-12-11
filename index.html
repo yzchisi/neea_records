@@ -556,7 +556,7 @@ body {
   margin: 0;
   background: #fff;
   position: relative;
-  overflow: hidden;
+  /* 删掉 overflow: hidden; */
 }
 #pageDetail .status-bar {
   display: none;
@@ -697,7 +697,6 @@ body {
 }
 .info-card {
   position: relative;
-  overflow: hidden;
   background: #ffffff;
   border: none;
   border-radius: 6px;
@@ -706,7 +705,9 @@ body {
     0   2px 8px rgba(0, 0, 0, 0.06),
     -2px 0  8px rgba(0, 0, 0, 0.06),
     2px  0  8px rgba(0, 0, 0, 0.06);
-  overflow‑x: auto;
+  overflow: visible; /* 去掉滚动 */
+  width: fit-content;
+  min-width: 100%; /* 内容短的时候，卡片依然铺满屏幕 */
 }
 .info-card::before {
   content: "";
