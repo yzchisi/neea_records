@@ -556,7 +556,7 @@ body {
   margin: 0;
   background: #fff;
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 #pageDetail .status-bar {
   display: none;
@@ -697,7 +697,6 @@ body {
 }
 .info-card {
   position: relative;
-  overflow: hidden;
   background: #ffffff;
   border: none;
   border-radius: 6px;
@@ -706,7 +705,7 @@ body {
     0   2px 8px rgba(0, 0, 0, 0.06),
     -2px 0  8px rgba(0, 0, 0, 0.06),
     2px  0  8px rgba(0, 0, 0, 0.06);
-  overflow‑x: auto;
+  overflow: visible;
 }
 .info-card::before {
   content: "";
@@ -722,9 +721,9 @@ body {
 }
 .row {
   min-height: 41px;
-  display: grid;
-  grid-template-columns: 172px auto;
+  display: flex;
   align-items: center;
+  justify-content: space-between;
   padding: 0 12px;
   font-size: 14px;
   position: relative;
@@ -748,7 +747,7 @@ body {
   white-space: nowrap;
 }
 .label:not(.score-sub) {
-  width: 4em;
+  padding-right: 12px;
   text-align: justify;
   text-align-last: justify;
 }
@@ -758,6 +757,7 @@ body {
   word-break: normal;
   font-variant-numeric: lining-nums;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 .score-sub {
   padding-left: 56px;
@@ -805,7 +805,6 @@ body {
   body { background: #eee; }
 }
 @media (max-width: 430px) {
-  .row { grid-template-columns: 156px auto; }
   .score-sub { padding-left: 44px; }
 }
 </style>
