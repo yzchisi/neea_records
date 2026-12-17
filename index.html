@@ -767,6 +767,10 @@ body {
   text-overflow: ellipsis;
 }
 
+.row-dept {
+  grid-template-columns: 110px minmax(320px, 1fr);
+}
+
 .score-sub {
   padding-left: 56px;
   font-weight: 400;
@@ -816,9 +820,9 @@ body {
   .row {
     grid-template-columns: 110px minmax(0, 1fr);
   }
-
-  .score-sub {
-    padding-left: 44px;
+  .row-dept {
+    /* 手机端单独给院系右侧更大下限，按需调这个 360 */
+    grid-template-columns: 110px minmax(360px, 1fr);
   }
 }
 </style>
@@ -908,7 +912,7 @@ body {
 	  </div>
       <div class="row"><div class="label">身份证号</div><div class="value" id="idcard">--</div></div>
       <div class="row"><div class="label">学校</div><div class="value" id="school">--</div></div>
-      <div class="row"><div class="label">院系</div><div class="value" id="dept">--</div></div>
+      <div class="row row-dept"><div class="label">院系</div><div class="value" id="dept">--</div></div>
       <div class="row"><div class="label">准考证号</div><div class="value" id="examid">--</div></div>
       <div class="row"><div class="label">考试时间</div><div class="value" id="date">--</div></div>
       <div class="row"><div class="label">总    分</div><div class="value" id="total">574</div></div>
